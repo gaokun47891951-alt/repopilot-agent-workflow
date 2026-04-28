@@ -1,0 +1,6 @@
+$ python -m unittest discover -s tests -p "test_*.py"
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

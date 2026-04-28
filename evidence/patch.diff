@@ -1,0 +1,10 @@
+diff --git a/src/repopilot/filter_logic.py b/src/repopilot/filter_logic.py
+index 097f248..66b0c34 100644
+--- a/src/repopilot/filter_logic.py
++++ b/src/repopilot/filter_logic.py
+@@ -1,5 +1,6 @@
+ def normalize_filters(filters):
+-    first = filters[0]
++    if not filters:
++        return []
+     return [item.strip().lower() for item in filters if item and item.strip()]

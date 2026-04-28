@@ -1,0 +1,16 @@
+$ python -m unittest discover -s tests -p "test_*.py"
+E..
+======================================================================
+ERROR: test_empty_filters_are_safe (test_filter_logic.FilterLogicTests.test_empty_filters_are_safe)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_filter_logic.py", line 11, in test_empty_filters_are_safe
+    self.assertEqual(normalize_filters([]), [])
+  File "src/repopilot/filter_logic.py", line 2, in normalize_filters
+    first = filters[0]
+IndexError: list index out of range
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+FAILED (errors=1)
